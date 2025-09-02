@@ -33,7 +33,19 @@ Although tokens are most commonly used to represent text, they don’t have to b
 - **Video**,
 - And other types of data.
 
-At the time of writing, virtually no models support **multi-modal output**, and only a few models can handle **multi-modal inputs** (e.g., text combined with images or audio). However, as advancements in AI continue, we expect **multi-modality** to become much more common. This would allow models to process and generate a broader range of media, significantly expanding the scope of what tokens can represent and how models can interact with diverse types of data.
+Recent advancements have expanded what multimodal models can do.  
+Several models now support not only multimodal inputs but also **multimodal outputs**:
+
+- **OpenAI GPT-4o and GPT-5**: These models can generate **text, images, and audio outputs**, with GPT-5 extending into improved video and spatial reasoning capabilities. GPT-4o’s image generation is also integrated directly into ChatGPT, replacing earlier standalone image models.  
+- **Google Gemini Nano Banana (Gemini 2.5 Flash Image)**: Provides advanced **image generation and editing** through text prompts, enabling multi-step edits, image fusion, and style transfer.  
+
+For developers, this shift means multimodal agents can now return richer responses:
+- A chatbot that replies with both **text explanations and diagrams**.  
+- An educational tutor that provides **spoken explanations alongside text**.  
+- A creative assistant that outputs **edited or generated images directly**.  
+
+This shows that multimodal generation is no longer experimental—it's becoming mainstream.
+
 
 :::note
 In principle, **anything that can be represented as a sequence of tokens** could be modeled in a similar way. For example, **DNA sequences**—which are composed of a series of nucleotides (A, T, C, G)—can be tokenized and modeled to capture patterns, make predictions, or generate sequences. This flexibility allows transformer-based models to handle diverse types of sequential data, further broadening their potential applications across various domains, including bioinformatics, signal processing, and other fields that involve structured or unstructured sequences.
